@@ -2,6 +2,8 @@
 
 An end-to-end machine learning project for predicting residential house sale prices using the Ames Housing dataset.
 
+🚀 **[Live Demo](https://housepricepredictor-bydapppkwn6kz5vfsappqmmc.streamlit.app/)**
+
 The project covers exploratory data analysis, domain-aware preprocessing, model comparison, cross-validation, residual analysis, model persistence, and an interactive Streamlit web application for real-time predictions.
 
 ---
